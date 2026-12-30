@@ -1,0 +1,16 @@
+PK TOXIC AUDIO MASTER — SAMSUNG GALAXY A20s COMPATIBILITY REPORT
+Scanned: 15:57:12
+Environment: Android 10 Device
+Android UA Version: 10
+Root Required: NO
+
+--- CHECKS ---
+[LIMITED] Target Device Match (Samsung Galaxy A20s): Running on Android 10 Device. Install the exported Kotlin APK on SM-A207 for native AudioManager probes.
+[BLOCKED] Microphone Access Permission: Microphone permission blocked by browser/device settings.
+[SUPPORTED] Audio Hardware Enumeration: Detected 1 input(s) and 1 output(s). Output routing controlled by Android OS.
+[SUPPORTED] Web Audio Safety Limiter & EQ Engine: AudioContext ready at 48.0 kHz (~80.1 ms latency). Hardware-safe ±6 dB EQ + limiter available.
+[PERMISSION_NEEDED] AudioPlaybackCapture API (Android 10+): Android 10/11 supports user-consented playback capture inside the Kotlin APK, subject to each app’s capture policy.
+[BLOCKED] Direct Media → WhatsApp Mic Injection (No Root): Strictly blocked by Android OS security (MODE_IN_COMMUNICATION isolation). No rootless app can legally inject Reels/YouTube audio directly into WhatsApp call uplink.
+
+Inputs (1): Audio Input #1
+Outputs (1): Audio Output #1
